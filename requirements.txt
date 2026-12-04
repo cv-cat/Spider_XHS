@@ -9,3 +9,11 @@ aiohttp
 opencv-python
 numpy
 qrcode
+# ── 分析工具依赖 ──
+pandas
+jieba
+snownlp
+textstat
+wordcloud
+matplotlib
+seaborn
