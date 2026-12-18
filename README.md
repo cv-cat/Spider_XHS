@@ -52,6 +52,20 @@
 
 **主要做 AI 开发接入？可以试试 [FastAIToken](https://www.fastaitoken.com/register?aff=48J4VXUABAAV)，兼容 Codex / Claude Code / Gemini CLI 等主流工具。**
 
+---
+
+<div align="center">
+
+<a href="https://www.adspower.net/share/Bogh87">
+  <img src="./author/sponsors/adspower-banner.jpg" alt="AdsPower 指纹浏览器" width="100%">
+</a>
+
+</div>
+
+AdsPower 指纹浏览器为每个账号创建独立的浏览器环境，支持“一窗口一账号一 IP”，有效降低封号风险。注册即获周卡会员，购买环境时输入优惠码 **spiderxhs** 享折上折。
+
+**[点击注册 AdsPower](https://www.adspower.net/share/Bogh87)**
+
 ## 为什么需要这个项目？
 
 > **在 AI 大模型爆发的时代，内容运营的竞争本质是效率竞争。**
